@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moje stránka o Xavieru Baumaxovi
+  </title>
+  <style>
+.tab-switch, .tabs p { display: none; } 
+
+#zivot:checked ~ .zivot {display: block; } 
+#dílo:checked ~ .dílo {display: block; } 
+#diskografie:checked ~ .diskografie {display: block; } 
+body {margin: 0; }
+section {
+
+    background-color: aqua;
+    padding: 12px;
+}
+h1 {text-align: center; }
+.tabs {
+max-width: 800px;
+margin: 60px auto 120px auto;
+}
+.tabs p{
+padding: 12px;
+background-color: goldenrod;
+border: 5px solid saddlebrown;
+border-radius: 24px;
+margin: 0;
+font-size: 24px;
+line-height: 150%;
+}
+img { float: left; height: 100px; }
+.tab-head {
+    
+padding: 12px;
+background-color: goldenrod;
+border: 5px solid saddlebrown;
+border-radius: 24px 24px 0 0;
+display: inline-block;
+position: relative; 
+top: 5px;
+left: 20px;
+cursor: pointer;
+}
+.tab-switch:checked + label {border-bottom-color
+    :brown ; }
+
+    .bezova { background: coral; }
+
+    .gradient { background: linear-gradient( aqua, coral); height: 100px; }
+  </style>
+
+</head>
+<body>
+    <section>
+        <h1>
+            Xavier Baumaxa
+        </h1>
+
+        <div class="tabs">
+<input type="radio" name="tab-switch" class="tab-switch" id="zivot">
+<label class="tab-head" for="zivot">Život</label>
+<input type="radio" name="tab-switch" class="tab-switch" id="dílo">
+<label class="tab-head" for="dílo">Dílo</label>
+<input type="radio" name="tab-switch" class="tab-switch" id="diskografie">
+<label class="tab-head" for="diskografie">diskografie</label>
+<p class="zivot">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Xavier_Baumaxa_%283%29.JPG/330px-Xavier_Baumaxa_%283%29.JPG">
+    Xavier Baumaxa, vlastním jménem Lubomír Tichý je původem litvínovský písničkář a kytarista,
+     v současnosti žijící v Malhosticích na Teplicku. Jeho projev je založen na slovních hříčkách, parodiích na různé hudební styly a
+      zpěváky a popkulturních odkazech, styl svého hraní sám definuje jako akustický crossover. Písně, kterých pod pseudonymem napsal
+       už přes 150[1], jsou prokládány minimalistickou poezií ukrajinského básníka Em Rudenka.
+     
+</p>
+<p class="dílo"> 
+    Rané syrové písně vydal na debutovém albu Fenkám v roce 2003, kde jsou některé písně uvedeny básněmi, tohoto konceptu se pak Baumaxa drží i na dalších čtyřech albech.
+
+<img src="https://supraphonline.cz/cover/200/6/5/e/5144.jpg?1503593801">
+<br>
+<br>
+<br>
+<br>
+</p>
+<p class="diskografie">
+
+    <img src="https://www.tka.cz/tka/img/2020/xavier_baumaxa01.jpg">
+
+    Fenkám (2003)
+    Buranissimo forte (2005)
+    Retrofutro (2007)
+    Desperanto (2009) (s orchestrem Hněddé smyčce)
+    ...a ten Clintn, on mi hýkal (2009)
+    Coveranto (2010) (s orchestrem Hněddé smyčce)
+    Dawntempo (2013) (2CD, s Jazz Sex Tet)
+    Pijano (2015)
+    Idueto (2017)
+    F!asko (1. října 2021)
+    Slibotechno (30. května 2025)
+
+
+
+</p>
+
+
+
+</p>
+
+
+
+
+
+
+        </div>
+    </section>
+<div class="gradient"></div>
+
+        <section class="bezova">
+
+            <div class="akordeon">
+            <label for="legenda">Život</label>
+            <input type="checkbox" id="legenda">
+            <br>
+            Narodil se v mostecké
+            porodnici, vyrůstal však v nedalekém Litvínově (jelikož zde ne
+           existuje porodnice) na s
+           ídlišti Janov v rodině řidiče důlního velkostroje KU 300 v povrchovém Lomu ČSA a elektromontérky podniku Dehor Hamr.
+<p>
+
+
+    <label for="legenda">Dílo</label>
+    <input type="checkbox" id="legenda">
+    <br>
+    Rané syrové písně vydal na debutovém albu Fenkám v roce 2003, kde jsou některé písně uvedeny básněmi, tohoto konceptu se pak Baumaxa drží i na dalších čtyřech albech.
+</p>
+            <p>
+                <label for="legenda">Diskografie</label>
+                <input type="checkbox" id="legenda">
+                <br>
+                Fenkám (2003) Buranissimo forte (200
+                5) Retrofutro (2007) Desperanto (2009) (s orch
+                estrem Hněddé smyčce) ...a ten Clintn, on mi hýkal (2009) Coveranto (2010) (s orchestrem Hněddé 
+                smyčce) Dawntempo (2013) (2CD, s Jazz Sex Te
+                t) Pijano (2015) Idueto (2017) F!asko (1. října 2021) Slibotechno (30. května 2025)
+            </p>
+</section>
+    
+
+</body>
+</html>
